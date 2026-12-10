@@ -1,0 +1,70 @@
+{
+  "_comment": "Trae IDE DOM selectors - discovered via CDP probing 2026-12-10",
+  "chat": {
+    "root": ".ai-chat-v2-ide-root",
+    "session": ".ai-chat.chat-session",
+    "messageList": ".virtualized-message-list-view__virtuoso",
+    "taskList": ".ai-chat-v2-task-list"
+  },
+  "messages": {
+    "userTurn": ".turn__user-message",
+    "userMessage": ".user-message",
+    "userText": ".user-message-query-text",
+    "agentTurn": ".turn__agent-row",
+    "agentMessage": ".turn__agent-message",
+    "agentHeader": ".agent-message__header",
+    "agentTitle": ".agent-message__title",
+    "agentAvatar": ".agent-avatar",
+    "agentContent": ".agent-message-plan-flow",
+    "streamingIndicator": ".todo-progress-container--streaming"
+  },
+  "composer": {
+    "container": ".chat-input-v2-editor-part",
+    "input": ".chat-input-v2-input-box-editable[role=\"textbox\"]",
+    "inputParagraph": ".chat-input-v2__paragraph",
+    "sendButton": "button.chat-input-v2-send-button",
+    "attachButton": "button.compactToolbarTrigger",
+    "permissionModeButton": "button[class*=\"permissionModeTrigger\"]",
+    "modelSelectButton": "button.icd-model-select-trigger",
+    "voiceButton": "button.rtcVoicePluginButton",
+    "promptOptimizeButton": "button.chat-input-v2-prompt-optimize-button"
+  },
+  "toolbar": {
+    "newChatButton": "a.action-label.codicon.codicon-icube-NewChat",
+    "historyButton": "a.action-label.codicon.codicon-icube-History",
+    "searchButton": "a.action-label.codicon.codicon-search",
+    "exportButton": "a.action-label.codicon[aria-label=\"Export Chat\"]"
+  },
+  "mode": {
+    "soloTab": ".icube-mode-tab-label",
+    "agentButton": "button.icube-open-solo-lite-window-button",
+    "currentMode": "a.action-label.codicon.checked"
+  },
+  "model": {
+    "trigger": "button.icd-model-select-trigger",
+    "value": ".icd-model-select-trigger-value-name",
+    "portal": ".icube-model-select-portal"
+  },
+  "approval": {
+    "_comment": "Approval widgets appear dynamically when AI requests tool use",
+    "approvalMessage": "[class*=\"chat-tool-approval-message\"]",
+    "confirmationWidget": "[class*=\"chat-confirmation-widget-message\"]",
+    "toolInvocation": "[class*=\"chat-tool-invocation-part\"]",
+    "approveButtons": "button[class*=\"approve\"], button[aria-label*=\"批准\"], button[aria-label*=\"Approve\"]",
+    "rejectButtons": "button[class*=\"reject\"], button[aria-label*=\"拒绝\"], button[aria-label*=\"Reject\"]"
+  },
+  "parts": {
+    "auxiliarybar": "#workbench\\.parts\\.auxiliarybar",
+    "soloAiSidebar": "#workbench\\.parts\\.solo\\.aiSidebar"
+  },
+  "sessions": {
+    "_comment": "Chat history panel (opened via the history toolbar button)",
+    "panelContainer": ".ai-chat-history-container",
+    "container": ".icd-history-container",
+    "list": ".icd-history-list",
+    "item": ".icd-history-list-item",
+    "title": ".icd-history-list-item-title",
+    "timeGroup": ".icd-history-list-time-group-title",
+    "activeClass": "actived"
+  }
+}

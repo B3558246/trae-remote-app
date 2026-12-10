@@ -1,0 +1,14 @@
+{
+  "name": "trae-remote-relay",
+  "version": "0.1.0",
+  "description": "Relay server for remotely controlling Trae IDE via CDP",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
